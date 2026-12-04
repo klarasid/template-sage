@@ -1,14 +1,14 @@
 <?php
 /**
- * Bootcamp theme: footer, chat launcher, modals and scripts.
+ * Sage theme: footer, chat launcher, modals and scripts.
  */
 
-$footerAbout = bc_option('bootcamp_footer_about_us', '');
+$footerAbout = bc_option('sage_footer_about_us', '');
 $socials = [
-    'facebook' => ['Facebook', bc_option('bootcamp_fb_link', '')],
-    'twitter' => ['Twitter', bc_option('bootcamp_twitter_link', '')],
-    'youtube' => ['YouTube', bc_option('bootcamp_youtube_link', '')],
-    'instagram' => ['Instagram', bc_option('bootcamp_instagram_link', '')],
+    'facebook' => ['Facebook', bc_option('sage_fb_link', '')],
+    'twitter' => ['Twitter', bc_option('sage_twitter_link', '')],
+    'youtube' => ['YouTube', bc_option('sage_youtube_link', '')],
+    'instagram' => ['Instagram', bc_option('sage_instagram_link', '')],
 ];
 $chatEnabled = !empty($sysconf['chat_system']['enabled']) && !empty($sysconf['chat_system']['opac']);
 ?>
@@ -78,7 +78,7 @@ $chatEnabled = !empty($sysconf['chat_system']['enabled']) && !empty($sysconf['ch
 <script src="<?= JWB; ?>highlight.js"></script>
 <script src="<?= $coreAssets; ?>js/app_jquery.js"></script>
 <script>
-    window.BOOTCAMP = <?= json_encode([
+    window.SAGE = <?= json_encode([
         'loading' => __('Loading...'),
         'empty' => __('Nothing to show yet.'),
         'failed' => __('Could not load this section.'),
@@ -87,7 +87,7 @@ $chatEnabled = !empty($sysconf['chat_system']['enabled']) && !empty($sysconf['ch
         'titles' => __('Title'),
     ], JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>;
 </script>
-<script src="<?= $themeAssets; ?>js/bootcamp.js?v=<?= $assetVersion; ?>"></script>
+<script src="<?= $themeAssets; ?>js/sage.js?v=<?= $assetVersion; ?>"></script>
 <?php if (isset($engine, $opac) && ($searchTerms = (string) $opac->generateKeywords($engine->searchable_fields ?? [])) !== '[]' && $searchTerms !== ''): ?>
     <script>
         $('.bc-book-title, .bc-book-authors, .bc-book-notes').highlight(<?= $searchTerms; ?>);

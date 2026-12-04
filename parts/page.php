@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: generic content pages (information, news, help, librarian, member, detail, login ...).
+ * Sage theme: generic content pages (information, news, help, librarian, member, detail, login ...).
  */
 $pageKey = isset($_GET['p']) && is_string($_GET['p']) ? $_GET['p'] : '';
 $isMember = $pageKey === 'member';

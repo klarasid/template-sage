@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: wrapper used by login, forgot password, new password and visitor counter pages.
+ * Sage theme: wrapper used by login, forgot password, new password and visitor counter pages.
  * Those pages render their own content into $main_content, then hand over to the main layout.
  */
 if (!defined('INDEX_AUTH') || INDEX_AUTH != 1) {

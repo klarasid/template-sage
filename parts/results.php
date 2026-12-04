@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: catalogue search results.
+ * Sage theme: catalogue search results.
  */
 $resultKeywords = trim((string) ($keywords ?? ($_GET['keywords'] ?? '')));
 $isGridView = $_SESSION['LIST_VIEW'] === 'grid';

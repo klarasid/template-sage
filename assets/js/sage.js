@@ -8,7 +8,7 @@
         retry: 'Try again',
         loans: 'Loans',
         titles: 'Title'
-    }, window.BOOTCAMP || {});
+    }, window.SAGE || {});
 
     function qs(selector, scope) {
         return (scope || document).querySelector(selector);

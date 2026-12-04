@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: bibliographic record rendering for OPAC search results.
+ * Sage theme: bibliographic record rendering for OPAC search results.
  *
  * The search engine includes this file and calls biblio_list_format() once per record,
  * so the function name and signature are part of the SLiMS theme contract.

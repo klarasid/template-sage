@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: visitor counter (check-in kiosk).
+ * Sage theme: visitor counter (check-in kiosk).
  * lib/contents/visitor.inc.php requires this file, captures its output as $main_content
  * and then hands over to $main_template_path.
  */

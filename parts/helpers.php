@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme helpers.
+ * Sage theme helpers.
  * Every function is prefixed with bc_ and guarded so the file can be included from any template.
  */
 
@@ -47,7 +47,7 @@ if (!function_exists('bc_theme_url')) {
     {
         global $sysconf;
         $dir = trim($sysconf['template']['dir'] ?? 'template', '/');
-        $theme = trim($sysconf['template']['theme'] ?? 'bootcamp', '/');
+        $theme = trim($sysconf['template']['theme'] ?? 'sage', '/');
         return SWB . $dir . '/' . $theme . '/assets/' . ltrim($path, '/');
     }
 }
@@ -123,7 +123,7 @@ if (!function_exists('bc_main_menus')) {
             'librarian' => ['text' => __('Librarian'), 'url' => 'index.php?p=librarian'],
         ];
 
-        $app = bc_option('bootcamp_app_url', '');
+        $app = bc_option('sage_app_url', '');
         if ($app !== '') {
             $menus['app'] = ['text' => __('Download App'), 'url' => $app, 'external' => true];
         }

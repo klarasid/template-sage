@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: digital member card.
+ * Sage theme: digital member card.
  * Included by lib/contents/member.inc.php (sec=membercard) for a logged-in member.
  * Available: $sysconf, $card_conf, $card_logo, $size and the member session data.
  */

@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: news list item.
+ * Sage theme: news list item.
  * Called by lib/contents/news.inc.php as echo news_list_tpl(...).
  */
 

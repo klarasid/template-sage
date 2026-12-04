@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: document head, page chrome and primary navigation.
+ * Sage theme: document head, page chrome and primary navigation.
  * Included by index_template.inc.php, so every variable defined there is in scope.
  */
 
@@ -60,8 +60,8 @@ $selectedLang = $_COOKIE['select_lang'] ?? ($sysconf['default_lang'] ?? 'en_US')
     <link rel="stylesheet" href="<?= JWB; ?>colorbox/colorbox.css">
     <link rel="stylesheet" href="<?= JWB; ?>ion.rangeSlider/css/ion.rangeSlider.min.css">
     <link rel="stylesheet" href="<?= JWB; ?>ckeditor5/ckeditor5.css">
-    <link rel="stylesheet" href="<?= $themeAssets; ?>css/bootcamp.css?v=<?= bc_e($assetVersion); ?>">
-    <link rel="stylesheet" href="<?= $themeAssets; ?>css/bootcamp-components.css?v=<?= bc_e($assetVersion); ?>">
+    <link rel="stylesheet" href="<?= $themeAssets; ?>css/sage.css?v=<?= bc_e($assetVersion); ?>">
+    <link rel="stylesheet" href="<?= $themeAssets; ?>css/sage-components.css?v=<?= bc_e($assetVersion); ?>">
     <link rel="shortcut icon" href="<?= bc_e($favicon); ?>" type="image/x-icon">
     <script src="<?= $coreAssets; ?>js/vue.min.js"></script>
     <script src="<?= $coreAssets; ?>js/jquery.min.js"></script>

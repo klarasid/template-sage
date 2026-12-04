@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: advanced search and share modals (Bootstrap 4 modal behaviour, theme styling).
+ * Sage theme: advanced search and share modals (Bootstrap 4 modal behaviour, theme styling).
  */
 ?>
 <div class="modal fade bc-modal" id="adv-modal" tabindex="-1" role="dialog" aria-labelledby="adv-modal-title" aria-hidden="true">

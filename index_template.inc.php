@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme entry point.
+ * Sage theme entry point.
  * Opac::parseToTemplate() requires this file after the requested content has been rendered into $main_content.
  */
 if (!defined('INDEX_AUTH') || INDEX_AUTH != 1) {
@@ -11,13 +11,13 @@ require_once __DIR__ . '/parts/helpers.php';
 
 $imagesDisk = \SLiMS\Filesystems\Storage::images();
 $templateDirectory = trim($sysconf['template']['dir'] ?? 'template', '/');
-$templateName = trim($sysconf['template']['theme'] ?? 'bootcamp', '/');
+$templateName = trim($sysconf['template']['theme'] ?? 'sage', '/');
 $themeAssets = SWB . $templateDirectory . '/' . $templateName . '/assets/';
 $coreAssets = SWB . $templateDirectory . '/default/assets/';
 $assetVersion = (string) max(
-    @filemtime(__DIR__ . '/assets/css/bootcamp.css'),
-    @filemtime(__DIR__ . '/assets/css/bootcamp-components.css'),
-    @filemtime(__DIR__ . '/assets/js/bootcamp.js')
+    @filemtime(__DIR__ . '/assets/css/sage.css'),
+    @filemtime(__DIR__ . '/assets/css/sage-components.css'),
+    @filemtime(__DIR__ . '/assets/js/sage.js')
 );
 
 // Result view (list/grid) is kept in session and switched through a CSRF protected POST.

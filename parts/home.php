@@ -1,11 +1,11 @@
 <?php
 /**
- * Bootcamp theme: home page sections.
- * Collections, subjects and readers are filled by bootcamp.js from the OPAC JSON API.
+ * Sage theme: home page sections.
+ * Collections, subjects and readers are filled by sage.js from the OPAC JSON API.
  */
 
-$heroImage = bc_option('bootcamp_hero_image', '');
-$newsItems = bc_flag('bootcamp_latest_news') ? bc_latest_news($dbs, 2) : [];
+$heroImage = bc_option('sage_hero_image', '');
+$newsItems = bc_flag('sage_latest_news') ? bc_latest_news($dbs, 2) : [];
 
 $highlights = [[
     'label' => __('New Arrived'),
@@ -29,13 +29,13 @@ while (count($highlights) < 3 && $fallbacks) {
     $highlights[] = array_shift($fallbacks);
 }
 
-$contactDesc = bc_option('bootcamp_contact_desc', '');
-$mapLink = bc_option('bootcamp_map_link', '');
+$contactDesc = bc_option('sage_contact_desc', '');
+$mapLink = bc_option('sage_map_link', '');
 $hasSocial = (bool) array_filter([
-    bc_option('bootcamp_fb_link', ''), bc_option('bootcamp_twitter_link', ''),
-    bc_option('bootcamp_youtube_link', ''), bc_option('bootcamp_instagram_link', ''),
+    bc_option('sage_fb_link', ''), bc_option('sage_twitter_link', ''),
+    bc_option('sage_youtube_link', ''), bc_option('sage_instagram_link', ''),
 ]);
-$showContact = bc_flag('bootcamp_contact') && ($contactDesc !== '' || $mapLink !== '' || $hasSocial);
+$showContact = bc_flag('sage_contact') && ($contactDesc !== '' || $mapLink !== '' || $hasSocial);
 ?>
 <main id="bc-main" class="bc-home">
     <section class="bc-hero">
@@ -72,7 +72,7 @@ $showContact = bc_flag('bootcamp_contact') && ($contactDesc !== '' || $mapLink !
         <?php endforeach; ?>
     </section>
 
-    <?php if (bc_flag('bootcamp_topics')): ?>
+    <?php if (bc_flag('sage_topics')): ?>
         <section class="bc-discovery bc-discovery--topics" id="catalogue">
             <div class="bc-section-heading">
                 <div>
@@ -94,7 +94,7 @@ $showContact = bc_flag('bootcamp_contact') && ($contactDesc !== '' || $mapLink !
         </section>
     <?php endif; ?>
 
-    <?php if (bc_flag('bootcamp_popular_collection')): ?>
+    <?php if (bc_flag('sage_popular_collection')): ?>
         <section class="bc-discovery" id="popular">
             <div class="bc-section-heading">
                 <div>
@@ -103,14 +103,14 @@ $showContact = bc_flag('bootcamp_contact') && ($contactDesc !== '' || $mapLink !
                 </div>
                 <a href="index.php?search=search" class="bc-text-link"><?= __('Explore all books'); ?> <span aria-hidden="true">↗</span></a>
             </div>
-            <?php if (bc_flag('bootcamp_popular_subject')): ?>
+            <?php if (bc_flag('sage_popular_subject')): ?>
                 <div class="bc-subject-row" data-bc-subjects="index.php?p=api/subject/popular" hidden></div>
             <?php endif; ?>
             <div class="bc-collection-area" data-bc-collection="index.php?p=api/biblio/popular"></div>
         </section>
     <?php endif; ?>
 
-    <?php if (bc_flag('bootcamp_new_collection')): ?>
+    <?php if (bc_flag('sage_new_collection')): ?>
         <section class="bc-discovery bc-discovery--latest" id="latest">
             <div class="bc-section-heading">
                 <div>
@@ -123,7 +123,7 @@ $showContact = bc_flag('bootcamp_contact') && ($contactDesc !== '' || $mapLink !
         </section>
     <?php endif; ?>
 
-    <?php if (bc_flag('bootcamp_top_reader')): ?>
+    <?php if (bc_flag('sage_top_reader')): ?>
         <section class="bc-discovery bc-discovery--readers" id="readers" data-bc-readers-section hidden>
             <div class="bc-section-heading">
                 <div>

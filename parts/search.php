@@ -1,6 +1,6 @@
 <?php
 /**
- * Bootcamp theme: catalogue search box with search-by chips, advanced search and recent searches.
+ * Sage theme: catalogue search box with search-by chips, advanced search and recent searches.
  * Expects $searchVariant ('hero' or 'inner') and $searchId to be set by the includer.
  */
 
